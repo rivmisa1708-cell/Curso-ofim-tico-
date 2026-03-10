@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Equipo del Proyecto</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+}
+
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:30px;
+cursor:pointer;
+}
+
+.sidebar{
+position:fixed;
+left:-270px;
+top:0;
+width:260px;
+height:100%;
+background:#111;
+padding-top:60px;
+transition:0.4s;
+}
+
+.sidebar a{
+display:block;
+padding:15px 25px;
+color:#00ffff;
+text-decoration:none;
+font-weight:600;
+}
+
+.sidebar a:hover{
+background:#00ffff;
+color:black;
+padding-left:35px;
+}
+
+.sidebar.active{
+left:0;
+}
+
+.contenido{
+padding:100px 40px;
+max-width:1000px;
+margin:auto;
+}
+
+h1{
+color:#00ffff;
+margin-bottom:30px;
+text-align:center;
+}
+
+.lista{
+margin-bottom:40px;
+text-align:center;
+}
+
+.lista ul{
+list-style:none;
+}
+
+/* EQUIPO */
+
+.equipo{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:40px;
+margin-top:20px;
+}
+
+.integrante{
+background:#111;
+padding:25px;
+border-radius:15px;
+text-align:center;
+border:3px solid #00ffff;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.integrante:hover{
+transform:scale(1.05);
+}
+
+.integrante img{
+width:150px;
+height:150px;
+object-fit:cover;
+border-radius:50%;
+border:4px solid #00ffff;
+margin-bottom:15px;
+}
+
+.integrante h3{
+font-size:18px;
+}
+
+.contacto{
+margin-top:40px;
+font-size:18px;
+text-align:center;
+}
+
+.encuesta{
+margin-top:40px;
+text-align:center;
+}
+
+.boton-encuesta{
+background:#00ffff;
+color:black;
+padding:15px 30px;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+font-size:18px;
+display:inline-block;
+margin-top:20px;
+}
+
+.boton-encuesta:hover{
+background:white;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+<script>
+function toggleMenu(){
+document.querySelector(".sidebar").classList.toggle("active");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<div class="sidebar">
+<a href="index.html">Inicio</a>
+<a href="curso.html">Curso Básico</a>
+<a href="windows.html">Sistema Operativo</a>
+<a href="ofimatica.html">Ofimática</a>
+<a href="internet.html">Internet 2026</a>
+<a href="google.html">Google 2026</a>
+<a href="herramientas.html">Herramientas</a>
+<a href="gmail.html">Crear Gmail</a>
+<a href="outlook.html">Crear Outlook</a>
+<a href="equipo.html">Equipo</a>
+</div>
+
+<div class="contenido">
+
+<h1>SOLUCIONES DIGITALES MGLYCC 👩🏻‍💻🧑🏻‍💻</h1>
+
+<div class="lista">
+
+<p><b>Integrantes del equipo:</b></p>
+
+</div>
+
+<div class="equipo">
+
+<div class="integrante">
+<img src="imagenes/misa.jpeg">
+<h3>Alejandro Misael De Los Santos Rivera</h3>
+</div>
+
+<div class="integrante">
+<img src="imagenes/yani.jpeg">
+<h3>Yanitza Pamela Vázquez Peralta</h3>
+</div>
+
+<div class="integrante">
+<img src="imagenes/gera.jpeg">
+<h3>Gerardo Daniel Fernández Cabrera</h3>
+</div>
+
+<div class="integrante">
+<img src="imagenes/mari.jpeg">
+<h3>María del Carmen Ávila</h3>
+</div>
+
+<div class="integrante">
+<img src="imagenes/cris.jpeg">
+<h3>Cristian Josué Molina Sánchez</h3>
+</div>
+
+<div class="integrante">
+<img src="imagenes/les.jpeg">
+<h3>Lesly Arleth Méndez Ojeda</h3>
+</div>
+
+</div>
+
+<div class="contacto">
+
+<p><b>Gmail:</b></p>
+
+<a href="mailto:rivmisa1708@gmail.com" style="color:#00ffff;">
+rivmisa1708@gmail.com
+</a>
+
+<br><br>
+
+<p><b>Número telefónico:</b></p>
+
+<p>
++52 273 111 2485
+</p>
+
+</div>
+
+<div class="encuesta">
+
+<h2 style="margin-bottom:20px;color:#00ffff;">
+Encuesta del Curso
+</h2>
+
+<p>Haz clic en el botón para responder nuestra encuesta.</p>
+
+<a href="https://forms.gle/VgYnuQN23GapBiDr5" target="_blank" class="boton-encuesta">
+Responder Encuesta
+</a>
+
+</div>
+
+</div>
+
+<footer>
+Proyecto elaborado por Soluciones Digitales MGLYCC 👩🏻‍💻🧑🏻‍💻 - 2026
+</footer>
+
+</body>
+</html>

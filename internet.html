@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Internet y Comunicación 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:30px;
+cursor:pointer;
+}
+
+.sidebar{
+position:fixed;
+left:-270px;
+top:0;
+width:260px;
+height:100%;
+background:#111;
+padding-top:60px;
+transition:0.4s;
+}
+
+.sidebar a{
+display:block;
+padding:15px 25px;
+color:#00ffff;
+text-decoration:none;
+font-weight:600;
+}
+
+.sidebar a:hover{
+background:#00ffff;
+color:black;
+padding-left:35px;
+}
+
+.sidebar.active{
+left:0;
+}
+
+.contenido{
+padding:100px 40px;
+max-width:1000px;
+margin:auto;
+}
+
+h1{
+color:#00ffff;
+margin-bottom:20px;
+}
+
+img{
+width:450px;
+display:block;
+margin:20px auto;
+border-radius:10px;
+}
+
+.video{
+text-align:center;
+margin-top:25px;
+}
+
+iframe{
+width:800px;
+height:450px;
+max-width:100%;
+border:none;
+border-radius:10px;
+}
+
+ul{
+line-height:1.8;
+font-size:18px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+</style>
+
+<script>
+function toggleMenu(){
+document.querySelector(".sidebar").classList.toggle("active");
+}
+</script>
+
+</head>
+<body>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<div class="sidebar">
+<a href="index.html">Inicio</a>
+<a href="curso.html">Curso Básico</a>
+<a href="windows.html">Sistema Operativo</a>
+<a href="ofimatica.html">Ofimática</a>
+<a href="internet.html">Internet 2026</a>
+<a href="google.html">Google 2026</a>
+<a href="herramientas.html">Herramientas</a>
+<a href="gmail.html">Crear Gmail</a>
+<a href="outlook.html">Crear Outlook</a>
+</div>
+
+<div class="contenido">
+
+<h1>Internet y Comunicación 2026</h1>
+
+<img src="imagenes/internet.jfif">
+
+<ul>
+<li>Comunicación digital moderna</li>
+<li>Herramientas colaborativas</li>
+<li>Seguridad en línea</li>
+</ul>
+
+<img src="imagenes/comunicacion.jfif">
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/ftAzRtcKaDU" allowfullscreen></iframe>
+</div>
+
+</div>
+
+<footer>
+Proyecto elaborado por Soluciones Digitales MGLYCC 👩🏻‍💻🧑🏻‍💻 - 2026
+</footer>
+
+</body>
+</html>

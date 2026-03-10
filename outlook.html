@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Crear Cuenta Outlook</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:linear-gradient(135deg,#232526,#414345);
+color:white;
+}
+
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:30px;
+cursor:pointer;
+}
+
+.sidebar{
+position:fixed;
+left:-270px;
+top:0;
+width:260px;
+height:100%;
+background:#111;
+padding-top:60px;
+transition:0.4s;
+}
+
+.sidebar a{
+display:block;
+padding:15px 25px;
+color:#00ffff;
+text-decoration:none;
+font-weight:600;
+}
+
+.sidebar a:hover{
+background:#00ffff;
+color:black;
+padding-left:35px;
+}
+
+.sidebar.active{
+left:0;
+}
+
+.contenido{
+padding:100px 40px;
+}
+
+h1{
+color:#00ffff;
+margin-bottom:20px;
+}
+
+ol{
+line-height:1.8;
+font-size:18px;
+margin-bottom:40px;
+}
+
+video{
+width:500px;
+margin-top:20px;
+border-radius:10px;
+}
+
+/* BOTON CREAR CUENTA */
+
+.boton-outlook{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#0078D4;
+color:white;
+font-size:18px;
+font-weight:600;
+border-radius:10px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.boton-outlook:hover{
+background:#00a2ff;
+transform:scale(1.05);
+}
+
+.boton-container{
+text-align:center;
+margin-top:30px;
+}
+
+</style>
+
+<script>
+function toggleMenu(){
+document.querySelector(".sidebar").classList.toggle("active");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<div class="sidebar">
+<a href="index.html">Inicio</a>
+<a href="curso.html">Curso Básico</a>
+<a href="windows.html">Sistema Operativo</a>
+<a href="ofimatica.html">Ofimática</a>
+<a href="internet.html">Internet 2026</a>
+<a href="google.html">Google 2026</a>
+<a href="herramientas.html">Herramientas</a>
+<a href="gmail.html">Crear Gmail</a>
+<a href="outlook.html">Crear Outlook</a>
+</div>
+
+<div class="contenido">
+
+<h1>Crear Cuenta Outlook</h1>
+
+<br><br>
+
+<img src="imagenes/out.jfif">
+
+<ol>
+<li>Entrar a www.outlook.com</li>
+<li>Seleccionar "Crear cuenta gratuita"</li>
+<li>Elegir dirección de correo</li>
+<li>Crear contraseña segura</li>
+<li>Completar información personal</li>
+<li>Confirmar registro</li>
+</ol>
+
+<!-- BOTON CREAR CUENTA -->
+
+<div class="boton-container">
+<a href="https://signup.live.com/" target="_blank" class="boton-outlook">
+Crear tu cuenta de Outlook
+</a>
+</div>
+
+<video controls>
+<source src="videos/out.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<footer style="text-align:center;padding:20px;margin-top:40px;">
+Proyecto elaborado por Soluciones Digitales MGLYCC👩🏻‍💻🧑🏻‍💻 - 2026
+</footer>
+
+</body>
+</html>

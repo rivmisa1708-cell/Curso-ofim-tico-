@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ofimática Básica</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:30px;
+cursor:pointer;
+}
+
+.sidebar{
+position:fixed;
+left:-270px;
+top:0;
+width:260px;
+height:100%;
+background:#111;
+padding-top:60px;
+transition:0.4s;
+overflow-y:auto;
+}
+
+.sidebar a{
+display:block;
+padding:15px 25px;
+color:#00ffff;
+text-decoration:none;
+font-weight:600;
+}
+
+.sidebar a:hover{
+background:#00ffff;
+color:black;
+padding-left:35px;
+}
+
+.sidebar.active{
+left:0;
+}
+
+.contenido{
+padding:100px 40px;
+max-width:1000px;
+margin:auto;
+}
+
+h1{
+color:#00ffff;
+margin-bottom:20px;
+}
+
+h2{
+margin-top:40px;
+margin-bottom:15px;
+}
+
+ul{
+line-height:1.8;
+font-size:18px;
+}
+
+img{
+width:420px;
+display:block;
+margin:20px auto;
+border-radius:10px;
+}
+
+.video{
+margin-top:25px;
+text-align:center;
+}
+
+iframe{
+width:800px;
+height:450px;
+max-width:100%;
+border:none;
+border-radius:10px;
+}
+
+/* PANEL DE APLICACIONES */
+
+.panel-apps{
+display:flex;
+justify-content:center;
+gap:40px;
+margin:40px 0;
+flex-wrap:wrap;
+}
+
+.app{
+background:#1b2b34;
+padding:25px;
+border-radius:15px;
+text-align:center;
+width:180px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+.app:hover{
+transform:scale(1.08);
+background:#00ffff;
+color:black;
+}
+
+.app img{
+width:70px;
+margin-bottom:10px;
+}
+
+.app a{
+text-decoration:none;
+color:inherit;
+font-weight:600;
+font-size:18px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:50px;
+font-size:14px;
+}
+
+</style>
+
+<script>
+function toggleMenu(){
+document.querySelector(".sidebar").classList.toggle("active");
+}
+</script>
+
+</head>
+<body>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<div class="sidebar">
+<a href="index.html">Inicio</a>
+<a href="curso.html">Curso Básico</a>
+<a href="windows.html">Sistema Operativo</a>
+<a href="ofimatica.html">Ofimática</a>
+<a href="internet.html">Internet 2026</a>
+<a href="google.html">Google 2026</a>
+<a href="herramientas.html">Herramientas</a>
+<a href="gmail.html">Crear Gmail</a>
+<a href="outlook.html">Crear Outlook</a>
+</div>
+
+<div class="contenido">
+
+<h1>Ofimática Básica</h1>
+
+<!-- PANEL DE APLICACIONES -->
+
+<div class="panel-apps">
+
+<div class="app">
+<a href="aplicaciones/word.docx">
+<img src="imagenes/word.jfif">
+<br>Abrir Word
+</a>
+</div>
+
+<div class="app">
+<a href="aplicaciones/excel.xlsx">
+<img src="imagenes/Excel.PNG">
+<br>Abrir Excel
+</a>
+</div>
+
+<div class="app">
+<a href="aplicaciones/power.pptx">
+<img src="imagenes/power.PNG">
+<br>Abrir PowerPoint
+</a>
+</div>
+
+</div>
+
+<h2>Word</h2>
+
+<img src="imagenes/word.jfif">
+
+<ul>
+<li>Procesador de texto</li>
+<li>Ctrl + S Guardar</li>
+<li>Insertar imágenes</li>
+</ul>
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/V5J7Us1EkVQ" allowfullscreen></iframe>
+</div>
+
+<h2>Excel</h2>
+
+<img src="imagenes/Excel.PNG">
+
+<ul>
+<li>Hoja de cálculo</li>
+<li>Fórmula =SUMA()</li>
+<li>Crear gráficos</li>
+</ul>
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/jmAUii6Htog" allowfullscreen></iframe>
+</div>
+
+<h2>PowerPoint</h2>
+
+<img src="imagenes/power.PNG">
+
+<ul>
+<li>Presentaciones</li>
+<li>Transiciones</li>
+<li>F5 reproducir</li>
+</ul>
+
+<div class="video">
+<iframe src="https://www.youtube.com/embed/1wKxHDL0fJg" allowfullscreen></iframe>
+</div>
+
+</div>
+
+<footer>
+Proyecto elaborado por Soluciones Digitales MGLYCC 👩🏻‍💻🧑🏻‍💻 - 2026
+</footer>
+
+</body>
+</html>

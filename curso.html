@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curso Básico de Informática</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:30px;
+cursor:pointer;
+z-index:1001;
+}
+
+.sidebar{
+position:fixed;
+left:-270px;
+top:0;
+width:260px;
+height:100%;
+background:#111;
+padding-top:60px;
+transition:0.4s;
+overflow-y:auto;
+}
+
+.sidebar a{
+display:block;
+padding:15px 25px;
+color:#00ffff;
+text-decoration:none;
+font-weight:600;
+}
+
+.sidebar a:hover{
+background:#00ffff;
+color:black;
+padding-left:35px;
+}
+
+.sidebar.active{left:0;}
+
+.contenido{
+padding:100px 40px;
+}
+
+h1{
+color:#00ffff;
+margin-bottom:30px;
+}
+
+h2{
+margin-top:40px;
+margin-bottom:20px;
+color:#00ffff;
+}
+
+ul,ol{
+line-height:1.8;
+font-size:18px;
+margin-bottom:20px;
+}
+
+/* 🔥 Tarjetas de componentes */
+.componentes-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:20px;
+border-radius:15px;
+text-align:center;
+transition:0.4s;
+box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00ffff;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* 🎥 Video */
+.video-container{
+margin-top:40px;
+text-align:center;
+}
+
+iframe{
+width:90%;
+max-width:900px;
+height:500px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,0.6);
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:60px;
+background:#111;
+}
+</style>
+
+<script>
+function toggleMenu(){
+document.querySelector(".sidebar").classList.toggle("active");
+}
+</script>
+
+</head>
+<body>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<div class="sidebar">
+<a href="index.html">Inicio</a>
+<a href="curso.html">Curso Básico</a>
+<a href="windows.html">Sistema Operativo</a>
+<a href="ofimatica.html">Ofimática</a>
+<a href="internet.html">Internet 2026</a>
+<a href="google.html">Google 2026</a>
+<a href="herramientas.html">Herramientas</a>
+<a href="gmail.html">Crear Gmail</a>
+<a href="outlook.html">Crear Outlook</a>
+</div>
+
+<div class="contenido">
+
+<h1>Curso Básico de Informática</h1>
+
+<h2>Componentes</h2>
+
+<div class="componentes-grid">
+
+<div class="card">
+<img src="imagenes/cpu.jfif" alt="CPU">
+<h3>CPU</h3>
+</div>
+
+<div class="card">
+<img src="imagenes/monitor.jfif" alt="Monitor">
+<h3>Monitor</h3>
+</div>
+
+<div class="card">
+<img src="imagenes/teclado.jfif" alt="Teclado">
+<h3>Teclado</h3>
+</div>
+
+<div class="card">
+<img src="imagenes/raton.jfif" alt="Ratón">
+<h3>Ratón</h3>
+</div>
+
+</div>
+
+<h2>Encendido</h2>
+<ol>
+<li>Conectar a corriente</li>
+<li>Presionar botón</li>
+<li>Esperar carga</li>
+</ol>
+
+<h2>Apagado</h2>
+<ol>
+<li>Cerrar programas</li>
+<li>Inicio → Apagar</li>
+</ol>
+
+<h2>Video: Apagado y Encendido</h2>
+
+<div class="video-container">
+<iframe 
+width="800" 
+height="450"
+src="https://www.youtube.com/embed/JuZNRjsfHls"
+title="Apagado y encendido de monitor"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+</div>
+
+</div>
+
+<footer>
+Soluciones Digitales MGLYCC 👩🏻‍💻🧑🏻‍💻 - 2026
+</footer>
+
+</body>
+</html>
